@@ -20,10 +20,24 @@ AI, writing pedagogy, and knowledge work
 Social justice–oriented, translingual pedagogy for multilingual and first-generation students
 Dissertation Research
 
-My dissertation examines how the consent and intake documents used by psychedelic retreats perform—or fail to perform—informed consent as a legal-rhetorical act, particularly for minority participants, across legally gray and offshore jurisdictions. The project treats these documents as a genre and draws on a mixed-methods survey of past retreat participants.
+Technical and professional communication; rhetoric and legal literacy; writing studies and multilingual pedagogy; AI and writing pedagogy; digital humanities; environmental and hybrid creative writing.  
 
-Digital Projects
-Distant reading of Florida's landscape and space-place rhetorics (in progress): a computational study of a growing corpus of nineteenth- and twentieth-century writing about Florida, using concordance, topic modeling, and sentiment analysis.
+DIGITAL AND RESEARCH SKILLS  
+
+Research methods: mixed-methods survey design (Likert-scale and open-ended instruments); qualitative coding; rhetorical and genre analysis; ethnographic fieldwork and interviews; IRB human-subjects protocols; archival and legal research.  
+Digital humanities and AI: digital humanities project support (CHDR); AI-integrated course and assignment design; critical evaluation of generative AI tools; multimodal and visual composition. Teaching technologies: Canvas LMS; Zoom; Google Workspace; Microsoft Office.  
+Editorial and publishing: Submittable; manuscript evaluation; copyediting and proofreading; Substack; WordPress.  
+Legal: legal drafting and analysis; statutory and constitutional interpretation; legal research databases (Manupatra, SCC Online).  
+
+MEMBERSHIPS AND LANGUAGES   
+
+Memberships: National Council of Teachers of English (NCTE); Association of Writers & Writing Programs (AWP);  
+Online Writing Centers Association (OWCA), Rhetoric Society of America (RSA), Southeastern Writing Center 
+Association (SWCA), International Association for Research on Service-Learning and Community Engagement  
+Graduate Student Network (IARSLCE GradSN), International Association for Research on Service-Learning and Community Engagement (IARSLCE)   
+
+Languages: English, Hindi, Gujarati, Urdu, Punjabi, Bhojpuri, Magahi, Sanskrit, hieroglyphics.  
+
 Conference Presentations
 Workshop. 15th Biennial Thomas R. Watson Conference in Rhetoric and Composition, Louisville, KY, November 2026 (forthcoming).
 Panel presentation. NCTE Annual Convention, Philadelphia, PA, November 2026 (forthcoming).
